@@ -1,0 +1,3 @@
+"Hello" 
+"Learning git is funny" 
+"Feature work" 
